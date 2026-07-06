@@ -56,4 +56,4 @@ The project was structured across five sequential phases:
 
 This project was completed as part of an ongoing SOC/Threat Intelligence portfolio by Moses Isemin (MozB-lab), an aspiring SOC Tier 1 / Cybersecurity Analyst.
 
-**Connect:** (https://github.com/MozB-lab) | linkedin.com/in/moses-isemin/
+**Connect:** (https://github.com/MozB-lab) | (https://www.linkedin.com/in/moses-isemin/)
